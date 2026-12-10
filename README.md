@@ -95,10 +95,11 @@ Everything profiled for Mercury is published on APIs.io rather than in this repo
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
+- [Mercury Webhooks](https://apis.io/asyncapis/mercury/mercury-webhooks/)
 - [Mercury Webhooks](https://apis.io/asyncapis/mercury/mercury-webhooks-asyncapi/)
 
 #### Event channels (1)
@@ -106,12 +107,6 @@ Event-driven and webhook contracts.
 Individual events and webhooks the provider emits.
 
 - [/mercury/webhook](https://apis.io/channels/mercury/mercury-webhook/)
-
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/mercury/](https://apis.io/graphqls/mercury/mercury-graphql/)
 
 #### MCP servers (1)
 
@@ -139,11 +134,25 @@ Postman and Open Collection request collections.
 - [Mercury Accounts Treasury API](https://apis.io/collections/mercury/open-mercury-treasury-api/)
 - [Mercury Accounts Webhooks API](https://apis.io/collections/mercury/open-mercury-webhooks-api/)
 
-#### Governance rules (1)
+#### Overlays (8)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Mercury Accounts Api Phrasing Overlay](https://apis.io/overlays/mercury/mercury-accounts-api-phrasing-overlay/)
+- [Mercury Cards Api Phrasing Overlay](https://apis.io/overlays/mercury/mercury-cards-api-phrasing-overlay/)
+- [Mercury Payments Api Phrasing Overlay](https://apis.io/overlays/mercury/mercury-payments-api-phrasing-overlay/)
+- [Mercury Recipients Api Phrasing Overlay](https://apis.io/overlays/mercury/mercury-recipients-api-phrasing-overlay/)
+- [Mercury Statements Api Phrasing Overlay](https://apis.io/overlays/mercury/mercury-statements-api-phrasing-overlay/)
+- [Mercury Transactions Api Phrasing Overlay](https://apis.io/overlays/mercury/mercury-transactions-api-phrasing-overlay/)
+- [Mercury Treasury Api Phrasing Overlay](https://apis.io/overlays/mercury/mercury-treasury-api-phrasing-overlay/)
+- [Mercury Webhooks Api Phrasing Overlay](https://apis.io/overlays/mercury/mercury-webhooks-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Mercury — asyncapi rules](https://apis.io/rules/mercury/mercury-asyncapi-spectral-rules/)
+- [Mercury API Rules](https://apis.io/rules/mercury/mercury-rules/)
 
 #### Security (2)
 
@@ -178,25 +187,31 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://mercury.com/)
 - [Documentation](https://docs.mercury.com/)
 - [Getting started](https://docs.mercury.com/docs/getting-started)
+- [API reference](https://docs.mercury.com/reference)
 - [Pricing](https://mercury.com/pricing)
+- [Support](https://support.mercury.com/hc/en-us/sections/28736349558420-Getting-Started)
 - [Changelog](https://docs.mercury.com/changelog)
 - [Blog](https://mercury.com/blog)
+- [Security](https://mercury.com/security)
+- [Terms of service](https://mercury.com/legal/terms)
+- [Privacy policy](https://mercury.com/legal/privacy)
 - [GitHub](https://github.com/MercuryTechnologies)
+- [Status](https://status.mercury.com)
 
 ## API Evangelist rating
 
-**Kin Score 38.8** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 38.0** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 56.9 |
+| Contract quality | 58.5 |
 | Contract governance | 13.6 |
-| Operational transparency | 26.3 |
-| Developer ergonomics | 29.8 |
-| Access clarity | 42.1 |
+| Operational transparency | 26.2 |
+| Developer ergonomics | 35.7 |
+| Access clarity | 34.0 |
 
-**Agent readiness 30.8** — agent-ready
+**Agent readiness 44.6** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -204,25 +219,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | documented (partial credit) |
 | MCP Server | verified |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
+| Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | full |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 9.4** — Banking & Open Finance
+**Regulatory alignment 4.7** — Banking & Open Finance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/mercury/](https://apis.io/providers/mercury/).
 
