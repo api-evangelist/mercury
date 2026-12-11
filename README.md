@@ -189,6 +189,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://docs.mercury.com/docs/getting-started)
 - [API reference](https://docs.mercury.com/reference)
 - [Pricing](https://mercury.com/pricing)
+- [Sign up](https://sandbox.mercury.com/signup)
 - [Support](https://support.mercury.com/hc/en-us/sections/28736349558420-Getting-Started)
 - [Changelog](https://docs.mercury.com/changelog)
 - [Blog](https://mercury.com/blog)
